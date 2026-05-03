@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Día Mamá ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌸 Feliz Día Mamá 🌸</h1>
+  <p class="mensaje">Gracias por tu amor infinito ❤️</p>
+</header>
+
+<!-- FOTO PRINCIPAL -->
+<section class="principal">
+  <img src="img/IMGMAMA 4.jpeg">
+</section>
+
+<!-- GALERIA -->
+<section class="galeria">
+  <img src="img/IMGMAMA 4.jpeg">
+  <img src="img/mama5.png">
+  <img src="img/IMGMAMA 2.jpeg">
+  <img src="img/IMGMAMA 4.jpeg">
+  <img src="img/mama6.png">
+  <img src="img/IMGMAMA1.jpeg">
+  <img src="img/mama8.png">
+  <img src="img/IMGMAMA3.jpeg">
+</section>
+
+<!-- CARTA -->
+<div class="carta">
+  <h2>💌 Carta para Mamá</h2>
+  <p id="textoCarta">Mamá,Gracias mamá por que me diste la vida 
+    y me entregaste tu amor.
+    por que velas mis sueños y modelaste mi corazon.
+    por que escuchaste mis dudas y tu consejo me hizo mejor.
+    por que hoy lucho y trabajo y tu nombre me da valor...</p>
+  <button onclick="cambiarMensaje()">Ver otro mensaje</button>
+</div>
+
+<!-- VIDEO AL FINAL -->
+<section class="video">
+  <video controls>
+    <source src="video/video.mp4" type="video/mp4">
+
+  </video>
+</section>
+<section class="video">
+  <video controls>
+
+    <source src="video/videoMama1.mp4" type="video/mp4">
+
+  </video>
+</section>
+<section class="video">
+  <video controls>
+
+    <source src="video/videoMama2.mp4" type="video/mp4">
+  </video>
+</section>
+<div id="visor" class="visor">
+  <img id="imgGrande">
+</div>
+<audio id="musica" autoplay muted loop>
+  <source src="musica/musica.mp3" type="audio/mp3">
+</audio>
+
+<button onclick="toggleMusica()">🎵 Música</button>
+
+<canvas id="lluvia"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
